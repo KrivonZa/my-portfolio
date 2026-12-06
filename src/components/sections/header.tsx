@@ -121,14 +121,14 @@ export default function Header({ scrollRef }: HeaderProps) {
         >
           <Image
             src="/logo_light.png"
-            alt="Logo"
+            alt="Kevin Truong logo"
             width={25}
             height={25}
             className="block dark:hidden"
           />
           <Image
             src="/logo_dark.png"
-            alt="Logo"
+            alt="Kevin Truong logo"
             width={25}
             height={25}
             className="hidden dark:block"

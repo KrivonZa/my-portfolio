@@ -99,7 +99,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/og-image-v2.png",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Preview of Kevin Truong developer portfolio website",
@@ -114,7 +114,7 @@ export const metadata: Metadata = {
 
     description: "Portfolio of Kevin Truong, Full-Stack and Mobile Developer.",
 
-    images: ["/og-image-v2.png"],
+    images: ["/og-image.png"],
   },
 };
 
