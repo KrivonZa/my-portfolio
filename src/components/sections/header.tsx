@@ -97,7 +97,7 @@ export default function Header({ scrollRef }: HeaderProps) {
     visible: { opacity: 1, y: 0 },
   };
 
-  const navLinks = ["About", "Experience", "Projects", "Contact"];
+  const navLinks = ["About", "Experience", "Projects", "Certifications", "Contact"];
   const isHeaderHidden = !isMobile && hidden;
 
   return (

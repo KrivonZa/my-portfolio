@@ -7,6 +7,7 @@ import {
   About,
   Experience,
   Projects,
+  Certifications,
   Contact,
   Footer,
 } from "@/components/sections";
@@ -35,6 +36,10 @@ export default function Home() {
 
       <section id="projects" className="min-h-svh">
         <Projects />
+      </section>
+
+      <section id="certifications" className="min-h-svh">
+        <Certifications />
       </section>
 
       <section id="contact" className="min-h-svh">

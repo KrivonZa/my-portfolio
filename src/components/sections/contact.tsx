@@ -69,13 +69,13 @@ export default function Contact() {
           className="w-3 grow-contact shadow-2xl"
         />
         <span className="text-4xl font-black section-index-contact mt-4 tracking-tighter">
-          100
+          101
         </span>
       </div>
 
       {/* --- DECORATIVE ELEMENTS (MOBILE) --- */}
       <div className="flex md:hidden items-center justify-between px-6 pt-12 pb-4 w-full">
-        <span className="text-3xl font-black section-index-contact">100</span>
+        <span className="text-3xl font-black section-index-contact">101</span>
         <GrowExpand direction="left" size="60px" className="h-1 grow-contact" />
       </div>
 

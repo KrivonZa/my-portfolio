@@ -92,6 +92,7 @@ body {
   --section-about-accent: oklch(63% 0.18 235);
   --section-experience-accent: oklch(62% 0.17 220);
   --section-projects-accent: oklch(58% 0.18 265);
+  --section-certifications-accent: oklch(64% 0.16 230);
   --section-contact-accent: oklch(67% 0.16 245);
   --particle-color: #4477ee;
   --particle-link-color: #6b8dff;
@@ -136,6 +137,7 @@ body {
   --section-about-accent: oklch(76% 0.16 238);
   --section-experience-accent: oklch(75% 0.15 222);
   --section-projects-accent: oklch(72% 0.17 265);
+  --section-certifications-accent: oklch(77% 0.15 230);
   --section-contact-accent: oklch(78% 0.15 246);
   --particle-color: #e8f0ff;
   --particle-link-color: #9fbfff;
@@ -226,6 +228,10 @@ body {
   background-color: var(--section-projects-accent);
 }
 
+.grow-certifications {
+  background-color: var(--section-certifications-accent);
+}
+
 .grow-contact {
   background-color: var(--section-contact-accent);
 }
@@ -244,6 +250,10 @@ body {
 
 .section-index-projects {
   color: color-mix(in oklch, var(--section-projects-accent), transparent 48%);
+}
+
+.section-index-certifications {
+  color: color-mix(in oklch, var(--section-certifications-accent), transparent 48%);
 }
 
 .section-index-contact {
