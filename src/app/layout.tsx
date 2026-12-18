@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Nunito_Sans, Roboto_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import ParticlesBackground from "@/components/backgrounds/pacticle-background";
 import { ThemeProvider } from "@/hooks/theme-provider";
@@ -205,6 +206,7 @@ export default function RootLayout({
         className={`${robotoFont.variable} ${nunitoSansFont.variable} antialiased`}
       >
         <Analytics />
+        <SpeedInsights />
         <ParticlesBackground />
         <div className="relative z-10">
           <ThemeProvider
