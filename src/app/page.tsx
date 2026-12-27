@@ -30,7 +30,7 @@ export default function Home() {
         <About />
       </section>
 
-      <section id="experience" className="h-svh">
+      <section id="experience" className="min-h-svh">
         <Experience />
       </section>
 

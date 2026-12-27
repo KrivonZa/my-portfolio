@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f3a" />
+      <stop offset="55%" stop-color="#12315c" />
+      <stop offset="100%" stop-color="#1b4978" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#f3d778" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)" />
+  <circle cx="1050" cy="60" r="220" fill="#ffffff" fill-opacity="0.04" />
+  <circle cx="140" cy="360" r="180" fill="#d4af37" fill-opacity="0.07" />
+  <rect x="0" y="388" width="1200" height="12" fill="url(#accent)" />
+  <g transform="translate(600, 175)" text-anchor="middle">
+    <text
+      y="-12"
+      fill="#f3d778"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+      font-size="88"
+      font-weight="900"
+      letter-spacing="14"
+    >
+      PHS
+    </text>
+    <rect x="-120" y="14" width="240" height="3" rx="1.5" fill="url(#accent)" />
+    <text
+      y="56"
+      fill="#ffffff"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+      font-size="28"
+      font-weight="700"
+      letter-spacing="6"
+    >
+      PHU HUNG SECURITIES
+    </text>
+    <text
+      y="90"
+      fill="#cbd5e1"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+      font-size="16"
+      font-weight="500"
+      letter-spacing="3"
+    >
+      ENTERPRISE PERFORMANCE &amp; KPI EVALUATION SYSTEM
+    </text>
+  </g>
+</svg>

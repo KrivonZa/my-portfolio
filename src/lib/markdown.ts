@@ -40,14 +40,18 @@ function resumeBody() {
       (p) =>
         `### ${p.title} (${p.period})\n\n*${p.role}* — [GitHub](${p.repo})\n\n${bullets(p.bullets)}`,
     ),
+    "## Education",
+    [
+      `### ${EDUCATION.school} (${EDUCATION.period})`,
+      `*${EDUCATION.degree}* — ${EDUCATION.location}`,
+      ...(EDUCATION.notes.length > 0
+        ? [EDUCATION.notes.map((n) => `- ${n}`).join("\n")]
+        : []),
+    ].join("\n\n"),
     "## Certifications",
     CERTIFICATIONS.map(
       (c) => `- [${c.name}](${c.url}) — ${c.issuer} (${c.period})`,
     ).join("\n"),
-    "## Education",
-    `### ${EDUCATION.school} (${EDUCATION.period})\n\n*${EDUCATION.degree}* — ${EDUCATION.location}\n\n${EDUCATION.notes
-      .map((n) => `- ${n}`)
-      .join("\n")}`,
   ].join("\n\n");
 }
 

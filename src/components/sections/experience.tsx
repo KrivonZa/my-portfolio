@@ -6,17 +6,24 @@ import {
 } from "@/components/motions";
 
 export default function Experience() {
+  const phsDesc = [
+    "Intern Full-Stack Developer | Oct 2026 - Present",
+    "Built and launched an interim 360-degree feedback web app (Next.js, Google Apps Script, ExcelJS) in 2 days for 60+ participants, cutting HR consolidation time from 4-5 days of overtime to near zero.",
+    "Replaced legacy HR spreadsheets with a self-service KPI, check-in, and 360-degree evaluation platform (NestJS, Prisma, PostgreSQL) serving 120+ employees and scaling to 230+ company-wide.",
+    "Built a Turborepo frontend (React, Vite, Redux Toolkit, Tailwind) with Staff & Admin portals hitting 99 Performance, 96 Accessibility, and 100 Best Practices (Lighthouse).",
+    "Implemented multi-portal JWT auth, a 50+ permission RBAC system with dynamic HQ/branch approval routing, transactional Excel imports, and 390+ automated Vitest unit/E2E tests on GitHub Actions CI.",
+  ];
+
   const amazingTechDesc = [
-    "Mobile Developer | Sep 2024 - Mar 2025",
-    "Worked with a team of 3 to architect and ship a React Native social platform (Sicpays).",
-    "Built high-performance RTMP livestreaming and reels-style video interactions.",
-    "Optimized state management for real-time gifting and intelligent media caching.",
-    "Integrated full-cycle Stripe monetization for premium user transactions.",
-    "Specialized in scalable mobile architecture for high-performance device tiers.",
-];
+    "Intern Mobile Developer | Sep 2024 - Mar 2025",
+    "Developed livestreaming with real-time chat and virtual gifting updating instantly for all users on Sicpays.",
+    "Built an infinite-scroll video feed with search, filtering, and sorting for Android.",
+    "Integrated Stripe for wallet top-ups, transactions, and payment history with error handling.",
+    "Enabled English/Vietnamese localization, dark/light theme switching, authentication, profile management, custom playlists, and watch history modules.",
+  ];
 
   return (
-    <div className="relative h-svh w-full flex flex-col overflow-hidden font-nunito-sans">
+    <div className="relative min-h-svh w-full flex flex-col overflow-hidden font-nunito-sans">
       <div className="absolute top-0 right-8 hidden md:flex flex-col items-center">
         <GrowExpand
           direction="down"
@@ -53,9 +60,20 @@ export default function Experience() {
         </div>
       </div>
 
-      {/* CONTENT CARD */}
-      <div className="flex-1 flex items-center justify-center p-4 md:p-12">
-        <ScrollFade direction="up" delay={200} className="w-full max-w-6xl">
+      {/* CONTENT CARDS */}
+      <div className="flex-1 flex flex-col items-center justify-center gap-8 p-4 md:p-12 z-10">
+        <ScrollFade direction="up" delay={150} className="w-full max-w-6xl">
+          <div className="relative h-[45svh] w-full sm:h-[52svh] md:h-auto md:aspect-21/9 lg:aspect-3/1">
+            <ContentCard
+              imageSrc="/companies/phs.svg"
+              title="Phu Hung Securities (PHS)"
+              description={phsDesc}
+              alt="Phu Hung Securities company banner"
+            />
+          </div>
+        </ScrollFade>
+
+        <ScrollFade direction="up" delay={250} className="w-full max-w-6xl">
           <div className="relative h-[45svh] w-full sm:h-[52svh] md:h-auto md:aspect-21/9 lg:aspect-3/1">
             <ContentCard
               imageSrc="/companies/amazing.webp"

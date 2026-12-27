@@ -18,18 +18,22 @@ export const PROFILE = {
 };
 
 export const SUMMARY =
-  "Full-stack developer who enjoys owning features end-to-end, from database schema to UI. Over the past year, I've built and shipped three full-stack products across logistics, healthcare, and business management, primarily on the React/Next.js and Node.js/NestJS stack — designing REST APIs, real-time features (Socket.io, SSE), and the interfaces that consume them. I move comfortably between frontend and backend.";
+  "Full-stack developer who enjoys owning features end-to-end, from database schema to UI. Experienced in building and shipping production web and mobile products across enterprise HR/fintech, logistics, and business management on the TypeScript, React/Next.js, and Node.js/NestJS stack - designing secure REST APIs, granular RBAC, real-time systems (Socket.io, SSE), and multi-portal interfaces.";
 
 export const SKILLS: { label: string; value: string }[] = [
   { label: "Languages", value: "TypeScript, JavaScript" },
   {
     label: "Frontend",
     value:
-      "HTML5, CSS3, ReactJS, Next.js, Angular, Astro, Redux Toolkit, Tailwind CSS, Bootstrap",
+      "HTML5, CSS3, React, Next.js, Angular, Astro, Vite, Redux Toolkit, Tailwind CSS, Zod, i18next",
   },
-  { label: "Backend", value: "Node.js, NestJS, Express" },
+  { label: "Backend", value: "Node.js, NestJS, Express, Swagger/OpenAPI" },
   { label: "Mobile", value: "React Native" },
-  { label: "Databases & Tools", value: "MongoDB, PostgreSQL, Prisma, Git, Figma" },
+  {
+    label: "Databases, Cloud & Tools",
+    value:
+      "PostgreSQL, MongoDB, Prisma, AWS, Docker, Turborepo, Vitest, Firebase, Git, GitHub Actions, Figma",
+  },
 ];
 
 export const EXPERIENCE: {
@@ -40,6 +44,34 @@ export const EXPERIENCE: {
   bullets: Bullet[];
 }[] = [
   {
+    company: "PHU HUNG SECURITIES (PHS)",
+    period: "10/2026 - Present",
+    role: "Intern Full-Stack Developer | Enterprise Performance & KPI Evaluation System",
+    location: "Ho Chi Minh City, Vietnam",
+    bullets: [
+      {
+        label: "Rapid 360-Degree Pilot",
+        text: "Built and launched an interim 360-degree feedback web app (Next.js, Google Apps Script, ExcelJS) in 2 days for 60+ participants, cutting HR consolidation time from 4-5 days of overtime to near zero.",
+      },
+      {
+        label: "Enterprise KPI System",
+        text: "Replaced legacy and spreadsheet-based HR workflows with a self-service KPI, check-in, and 360-degree evaluation platform (NestJS, Prisma, PostgreSQL) serving 120+ employees initially and scaling to 230+ company-wide.",
+      },
+      {
+        label: "Multi-Portal Frontend & Performance",
+        text: "Built a Turborepo frontend (React, Vite, Redux Toolkit, Tailwind) separating Staff and Admin portals with shared UI, applying pilot feedback to hit 99 Performance, 96 Accessibility, and 100 Best Practices (Lighthouse).",
+      },
+      {
+        label: "Access Control & Security",
+        text: "Implemented isolated multi-portal JWT authentication and a 50+ permission RBAC system with dynamic HQ/branch approval routing and reporting-line scoping to protect cross-department evaluation data.",
+      },
+      {
+        label: "Automation & Reliability",
+        text: "Delivered transactional Excel bulk employee imports, Firebase Storage file handling, and 390+ automated Vitest unit and E2E tests running on GitHub Actions CI to prevent regressions across core workflows.",
+      },
+    ],
+  },
+  {
     company: "AMAZING TECH",
     period: "09/2024 - 03/2025",
     role: "Intern Mobile Developer | Sicpays (Social Live-Streaming App)",
@@ -47,23 +79,23 @@ export const EXPERIENCE: {
     bullets: [
       {
         label: "Real-Time Features",
-        text: "Developed livestreaming capabilities including real-time chat and a virtual gifting system that updates instantly for all users during live sessions.",
+        text: "Developed livestreaming with real-time chat and virtual gifting updating instantly for all users.",
       },
       {
         label: "Feed Optimization",
-        text: "Built an infinite-scroll video feed with search, filtering, and sorting to handle large media content lists smoothly on Android devices.",
+        text: "Built an infinite-scroll video feed with search, filtering, and sorting for Android.",
       },
       {
         label: "Payment Integration",
-        text: "Integrated Stripe payments to handle wallet top-ups, transaction flows, and payment history with robust error handling.",
+        text: "Integrated Stripe for wallet top-ups, transactions, and payment history with error handling.",
       },
       {
         label: "Localization & UI Systems",
-        text: "Enabled multi-language support (English/Vietnamese) and dark/light theme switching across the entire application.",
+        text: "Enabled English/Vietnamese localization and dark/light theme switching across the app.",
       },
       {
         label: "Core Mobile Modules",
-        text: "Developed core mobile features including authentication, profile management, custom playlists, and watch history.",
+        text: "Built authentication, profile management, custom playlists, and watch history modules.",
       },
     ],
   },
@@ -100,7 +132,7 @@ export const PROJECTS: {
       },
       {
         label: "Mobile Engineering",
-        text: "Developed React Native screens for product listings, account management, and authentication flows targeting Android.",
+        text: "Developed Android screens in React Native for product listings, account management, and authentication flows.",
       },
     ],
   },
@@ -124,39 +156,11 @@ export const PROJECTS: {
       },
       {
         label: "GIS & Location Services",
-        text: "Integrated Goong Map and Leaflet for route visualization and real-time location tracking across web and mobile applications.",
+        text: "Integrated Goong Map and Leaflet for route visualization and real-time tracking.",
       },
       {
-        label: "Real-Time Communication",
-        text: "Built real-time chat and notification features using Socket.io/NestJS, contributed to dashboard analytics APIs, and developed an SEO-optimized Astro landing page for the platform.",
-      },
-    ],
-  },
-  {
-    title: "EduCare: School Healthcare Management Platform",
-    repo: "https://github.com/WDP301-SMMS",
-    period: "03/2025 - 07/2025",
-    role: "Backend & Mobile Developer",
-    bullets: [
-      {
-        label: "Tech Stack",
-        text: "Node.js, Express, PostgreSQL, React Native, Firebase, React.",
-      },
-      {
-        label: "Core API & Access Control",
-        text: "Developed Node.js/Express APIs for authentication, role-based access control, vaccination campaigns, health records, and appointment workflows using PostgreSQL.",
-      },
-      {
-        label: "Cross-Platform Mobile",
-        text: "Built React Native features for health profiles, appointments, medication management, notifications, and chat across parent and staff applications.",
-      },
-      {
-        label: "Push Notifications & Data Sync",
-        text: "Set up Firebase Cloud Messaging for push notifications and implemented data synchronization features to improve communication between mobile clients and backend services.",
-      },
-      {
-        label: "Admin Interfaces",
-        text: "Built React-based management interfaces for user administration, vaccination campaign oversight, and health-record reporting, along with UI enhancements for administrative workflows.",
+        label: "Real-Time & Web",
+        text: "Built Socket.io/NestJS chat and notifications, analytics APIs, and an SEO-optimized Astro site.",
       },
     ],
   },
@@ -165,7 +169,7 @@ export const PROJECTS: {
 export const CERTIFICATIONS: { name: string; issuer: string; period: string; url: string }[] = [
   {
     name: "AWS Certified Cloud Practitioner",
-    issuer: "Amazon Web Services Training and Certification",
+    issuer: "Amazon Web Services",
     period: "12/2026 - 12/2029",
     url: "https://www.credly.com/badges/a3f8de5f-0b9a-465a-9dd0-b69cd91460e7/",
   },
@@ -174,7 +178,8 @@ export const CERTIFICATIONS: { name: string; issuer: string; period: string; url
 export const EDUCATION = {
   school: "FPT University",
   period: "2022 - 2026",
-  degree: "Bachelor of Engineering, Software Engineering (GPA: 3.2/4.0)",
+  degree:
+    "Bachelor of Engineering, Software Engineering (GPA: 3.2/4.0 - Honourable Student in multiple semesters)",
   location: "Ho Chi Minh City",
-  notes: ["Recognized as an honourable student in multiple semesters."],
+  notes: [] as string[],
 };

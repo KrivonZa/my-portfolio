@@ -143,7 +143,7 @@ export default function ResumePage() {
 
           <section>
             <SectionTitle>Technical Skills</SectionTitle>
-            <div className="grid gap-y-1 text-sm md:grid-cols-[170px_1fr] md:text-[15px]">
+            <div className="grid gap-y-1 text-sm md:grid-cols-[200px_1fr] md:text-[15px]">
               {SKILLS.map((s) => (
                 <div key={s.label} className="contents">
                   <span className="font-bold text-foreground">{s.label}:</span>
@@ -198,6 +198,25 @@ export default function ResumePage() {
           </section>
 
           <section>
+            <SectionTitle>Education</SectionTitle>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+              <h3 className="font-black text-card-foreground">{EDUCATION.school}</h3>
+              <span className="text-sm font-medium text-muted-foreground">{EDUCATION.period}</span>
+            </div>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4 italic text-muted-foreground">
+              <span>{EDUCATION.degree}</span>
+              <span className="text-sm">{EDUCATION.location}</span>
+            </div>
+            {EDUCATION.notes.length > 0 && (
+              <ul className="mt-2 list-outside list-disc pl-5 text-sm text-muted-foreground md:text-[15px]">
+                {EDUCATION.notes.map((note) => (
+                  <li key={note}>{note}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+
+          <section>
             <SectionTitle>Certifications</SectionTitle>
             <div className="space-y-3">
               {CERTIFICATIONS.map((c) => (
@@ -212,7 +231,7 @@ export default function ResumePage() {
                         rel="noopener noreferrer"
                         className="text-sm font-semibold text-primary hover:underline"
                       >
-                        Credential
+                        Credly
                       </a>
                     </h3>
                     <span className="text-sm font-medium text-muted-foreground">{c.period}</span>
@@ -221,23 +240,6 @@ export default function ResumePage() {
                 </div>
               ))}
             </div>
-          </section>
-
-          <section>
-            <SectionTitle>Education</SectionTitle>
-            <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-              <h3 className="font-black text-card-foreground">{EDUCATION.school}</h3>
-              <span className="text-sm font-medium text-muted-foreground">{EDUCATION.period}</span>
-            </div>
-            <div className="flex flex-wrap items-baseline justify-between gap-x-4 italic text-muted-foreground">
-              <span>{EDUCATION.degree}</span>
-              <span className="text-sm">{EDUCATION.location}</span>
-            </div>
-            <ul className="mt-2 list-outside list-disc pl-5 text-sm text-muted-foreground md:text-[15px]">
-              {EDUCATION.notes.map((note) => (
-                <li key={note}>{note}</li>
-              ))}
-            </ul>
           </section>
         </div>
       </div>

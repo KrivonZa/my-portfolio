@@ -124,7 +124,7 @@ export default function Projects() {
           <ProjectCard
             imagePosition="right"
             title="Flipship"
-            year="Mar 2025 - Jul 2025"
+            year="Apr 2025 - Aug 2025"
             team="Startup Team (EXE Project)"
             role="Full Stack & Mobile Developer"
             description="A logistics platform connecting cargo senders with unused storage on passenger buses for a fast, safe, and affordable delivery solution. It helps senders save costs while allowing bus operators to earn extra income."
