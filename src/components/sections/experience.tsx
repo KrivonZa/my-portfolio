@@ -65,10 +65,10 @@ export default function Experience() {
         <ScrollFade direction="up" delay={150} className="w-full max-w-6xl">
           <div className="relative h-[45svh] w-full sm:h-[52svh] md:h-auto md:aspect-21/9 lg:aspect-3/1">
             <ContentCard
-              imageSrc="/companies/phs.svg"
+              imageSrc="/companies/phs.webp"
               title="Phu Hung Securities (PHS)"
               description={phsDesc}
-              alt="Phu Hung Securities company banner"
+              alt="Phu Hung Securities company logo"
             />
           </div>
         </ScrollFade>
