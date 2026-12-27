@@ -1,24 +1,36 @@
-# Truong Tan Dung Portfolio
+# Truong Tan Dung (Kevin Truong) Portfolio
 
-Author: Truong Tan Dung
+Author: Truong Tan Dung (Kevin Truong)
+Role: JavaScript Full-Stack Developer
+Location: Ho Chi Minh City, Vietnam
 Website: https://kevintruong-portfolio.vercel.app
 
 Description:
-Personal portfolio of Truong Tan Dung, a Full-Stack and Mobile Developer
-specializing in React, Next.js, TypeScript and modern web architecture.
+Personal portfolio and resume of Truong Tan Dung (Kevin Truong), a JavaScript Full-Stack
+and Mobile Developer building production web and mobile products across enterprise HR/fintech,
+logistics, and business management with TypeScript, React, Next.js, Node.js, NestJS,
+PostgreSQL, Prisma, React Native, and AWS.
+
+Highlights:
+- Intern Full-Stack Developer at Phu Hung Securities (PHS) — Enterprise Performance & KPI Evaluation System
+- Intern Mobile Developer at Amazing Tech — Sicpays (Social Live-Streaming App)
+- AWS Certified Cloud Practitioner (Amazon Web Services)
+- B.Eng. in Software Engineering, FPT University
 
 Topics:
-- Full Stack Development
-- Mobile Development
-- Next.js
-- React
-- TypeScript
-- Portfolio Projects
+- Full-Stack Development (TypeScript, React, Next.js, Node.js, NestJS)
+- Mobile Development (React Native)
+- Databases & Cloud (PostgreSQL, MongoDB, Prisma, AWS, Docker, Turborepo)
+- Security & Real-Time Systems (RBAC, JWT, Socket.io, SSE)
 
 Main Pages:
-https://kevintruong-portfolio.vercel.app
-https://kevintruong-portfolio.vercel.app/resume
+- https://kevintruong-portfolio.vercel.app
+- https://kevintruong-portfolio.vercel.app/resume
+
+Markdown Endpoints (for AI Agents):
+- https://kevintruong-portfolio.vercel.app/index.md
+- https://kevintruong-portfolio.vercel.app/resume.md
 
 Profiles:
-https://github.com/KrivonZa
-https://www.linkedin.com/in/kevin-truong-arn320/
+- https://github.com/KrivonZa
+- https://www.linkedin.com/in/kevin-truong-arn320

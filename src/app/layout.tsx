@@ -38,16 +38,22 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Portfolio of Kevin Truong, a Vietnamese Full-Stack and Mobile Developer specializing in React, Next.js, TypeScript, and modern web architecture.",
+    "Portfolio of Kevin Truong (Truong Tan Dung), a Vietnamese JavaScript Full-Stack & Mobile Developer specializing in TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, and AWS.",
 
   keywords: [
     "Kevin Truong",
     "Truong Tan Dung",
+    "JavaScript Full-Stack Developer",
     "Full Stack Developer",
     "Mobile Developer",
     "Next.js Developer",
     "React Developer",
+    "NestJS Developer",
+    "Node.js Developer",
     "TypeScript Developer",
+    "PostgreSQL",
+    "Prisma",
+    "AWS Certified Cloud Practitioner",
     "Vietnam Developer",
   ],
 
@@ -96,7 +102,7 @@ export const metadata: Metadata = {
     title: "Kevin Truong | Full-Stack & Mobile Developer",
 
     description:
-      "Portfolio of Kevin Truong, Full-Stack and Mobile Developer building modern web and mobile applications.",
+      "Portfolio of Kevin Truong (Truong Tan Dung), Full-Stack and Mobile Developer building production web and mobile applications with TypeScript, React/Next.js, Node.js/NestJS, and AWS.",
 
     images: [
       {
@@ -140,10 +146,30 @@ export default function RootLayout({
       width: 960,
       height: 1440,
     },
-    jobTitle: "Full-Stack & Mobile Developer",
+    jobTitle: "JavaScript Full-Stack Developer",
     nationality: "Vietnamese",
     description:
-      "Kevin Truong (also known as Truong Tan Dung) is a Vietnamese Full-Stack and Mobile Developer specializing in React, Next.js, TypeScript, and modern web application architecture.",
+      "Kevin Truong (also known as Truong Tan Dung) is a Vietnamese JavaScript Full-Stack and Mobile Developer specializing in TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, React Native, and AWS.",
+    worksFor: {
+      "@type": "Organization",
+      name: "Phu Hung Securities (PHS)",
+    },
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "FPT University",
+    },
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "AWS Certified Cloud Practitioner",
+        credentialCategory: "certification",
+        recognizedBy: {
+          "@type": "Organization",
+          name: "Amazon Web Services",
+        },
+        url: "https://www.credly.com/badges/a3f8de5f-0b9a-465a-9dd0-b69cd91460e7/",
+      },
+    ],
     sameAs: [
       "https://github.com/KrivonZa",
       "https://www.linkedin.com/in/kevin-truong-arn320",
@@ -151,12 +177,22 @@ export default function RootLayout({
     ],
     knowsLanguage: ["English", "Vietnamese"],
     knowsAbout: [
-      "Next.js",
-      "React",
       "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
       "Node.js",
-      "Mobile Development",
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "React Native",
+      "AWS",
+      "Docker",
+      "Turborepo",
+      "RBAC",
+      "REST APIs",
       "Full Stack Development",
+      "Mobile Development",
       "Web Performance",
       "Software Architecture",
     ],
